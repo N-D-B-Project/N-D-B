@@ -10,14 +10,12 @@ import { AppModule } from "./app.module.js";
 import {
 	EnvChecker,
 	NodeHandler,
-	otelSDK,
 	ShardingManager,
 	TopGGAutoPoster,
 } from "./lib/index.js";
 
 async function bootstrap() {
 	NodeHandler();
-	await otelSDK.start();
 	const app = await NestFactory.create(AppModule);
 	const configService = app.get<ConfigService>(ConfigService);
 	const logger = new Logger("Main");

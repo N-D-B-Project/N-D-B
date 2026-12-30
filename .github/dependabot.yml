@@ -44,9 +44,4 @@ updates:
         patterns:
           - "necord"
           - "@necord/*"
-      otel:
-        patterns:
-          - "@opentelemetry/*"
-          - "opentelemetry-*"
-          - "@sesamecare-oss/opentelemetry-node-metrics"
 
