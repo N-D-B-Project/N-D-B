@@ -47,14 +47,16 @@ jobs:
 
       - name: Add triage label to new issues
         if: github.event_name == 'issues'
-        uses: actions-ecosystem/action-add-labels@v1
-        with:
-          github_token: ${{ secrets.GITHUB_TOKEN }}
-          labels: triage
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          NUMBER: ${{ github.event.issue.number }}
+        run: gh api --method POST "repos/$GH_REPO/issues/$NUMBER/labels" -f "labels[]=triage"
 
       - name: Add needs-review label to new PRs
         if: github.event_name == 'pull_request'
-        uses: actions-ecosystem/action-add-labels@v1
-        with:
-          github_token: ${{ secrets.GITHUB_TOKEN }}
-          labels: needs-review
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          NUMBER: ${{ github.event.pull_request.number }}
+        run: gh api --method POST "repos/$GH_REPO/issues/$NUMBER/labels" -f "labels[]=needs-review"

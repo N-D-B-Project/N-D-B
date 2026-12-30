@@ -9,7 +9,6 @@
 <div align=center>
 
 [![Discord](https://img.shields.io/discord/679066351456878633.svg?label=&logo=discord&logoColor=ffffff&color=7389D8&labelColor=6A7EC2)](https://discord.gg/5CHARxbaRk)
-[![CodeFactor](https://www.codefactor.io/repository/github/n-d-b-project/n-d-b/badge)](https://www.codefactor.io/repository/github/n-d-b-project/n-d-b)
 [![Crowdin](https://badges.crowdin.net/n-d-b/localized.svg)](https://crowdin.com/project/n-d-b)
 
 </div>
