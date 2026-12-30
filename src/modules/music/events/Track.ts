@@ -22,6 +22,8 @@ import { Timer, WAIT } from "#src/utils/Tools.js";
 import { MusicService } from "../Music.service.js";
 import { PlayerProps } from "../types/constants.js";
 
+const EMBED_FIELD_VALUE_LIMIT = 1024;
+
 @Injectable()
 export class TrackEvents {
 	public constructor(
@@ -166,6 +168,9 @@ export class TrackEvents {
 	) {
 		const { guild, textChannel } =
 			await this.lavalinkService.extractPlayerData(player);
+		this.logger.error(
+			`Failed to play \`${track.info.title}\`: ${payload.exception?.message}`,
+		);
 		const embed = new EmbedBuilder()
 			.setAuthor({
 				name: this.client.user.username,
@@ -191,11 +196,13 @@ export class TrackEvents {
 						"Events.PlayerEvents.trackError.Embed.Fields.1",
 						guild.preferredLocale,
 					),
-					value: this.translate.getTranslation(
-						"Events.PlayerEvents.trackError.Embed.Fields.Content.1",
-						guild.preferredLocale,
-						{ PAYLOAD: payload.exception.message },
-					),
+					value: this.translate
+						.getTranslation(
+							"Events.PlayerEvents.trackError.Embed.Fields.Content.1",
+							guild.preferredLocale,
+							{ PAYLOAD: payload.exception?.message ?? "Unknown error" },
+						)
+						.slice(0, EMBED_FIELD_VALUE_LIMIT),
 				},
 			])
 			.setThumbnail(track.info.artworkUrl)

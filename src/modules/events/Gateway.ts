@@ -63,14 +63,13 @@ export class GatewayEvents {
 	@On("error")
 	public async onError(@Context() [error]: ContextOf<"error">) {
 		if (
-			(error instanceof DiscordAPIError &&
-				typeof error.code === "number" &&
-				this.IGNORED_ERRORS.includes(error.code)) ||
-			!(error instanceof DiscordAPIError)
+			error instanceof DiscordAPIError &&
+			typeof error.code === "number" &&
+			this.IGNORED_ERRORS.includes(error.code)
 		) {
 			return;
 		}
-		this.logger.log(`\nMessage: ${error.message}\nCause: ${error.stack}`);
+		this.logger.error(error.message, error.stack);
 	}
 
 	@OnEvent("rest")
