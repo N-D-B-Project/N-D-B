@@ -836,9 +836,9 @@ __metadata:
   languageName: node
   linkType: soft
 
-"@necord/lavalink@npm:^2.0.0":
-  version: 2.0.0
-  resolution: "@necord/lavalink@npm:2.0.0"
+"@necord/lavalink@npm:^2.0.1":
+  version: 2.0.1
+  resolution: "@necord/lavalink@npm:2.0.1"
   dependencies:
     tslib: "npm:^2.8.1"
   peerDependencies:
@@ -849,13 +849,13 @@ __metadata:
     necord: ^7.0.0
     reflect-metadata: ^0.2.1
     rxjs: ^7.2.0
-  checksum: 10c0/9b613c68f982fb7f68d1b3f4b28bc25170daea474fe72aef8c35ab0432ed83312387971c51e00a56268988cc18e5cf28678b67b760aac5ad941fa0e355ce35e1
+  checksum: 10c0/d55858f902dd0876257871592c6d23f2dc6673e333af3b29bc771312ee0010903d5e7790fec4119df4d23032c7a01e1481e32e385dff717148ec99b89b248a27
   languageName: node
   linkType: hard
 
-"@necord/localization@npm:^5.0.0":
-  version: 5.0.0
-  resolution: "@necord/localization@npm:5.0.0"
+"@necord/localization@npm:^5.0.1":
+  version: 5.0.1
+  resolution: "@necord/localization@npm:5.0.1"
   dependencies:
     tslib: "npm:^2.8.1"
   peerDependencies:
@@ -865,7 +865,7 @@ __metadata:
     necord: ^7.0.0
     reflect-metadata: ^0.2.1
     rxjs: ^7.2.0
-  checksum: 10c0/782e4a80b3977cced5898061d00d0b43bcdb0299a875444caa6ea7e1c19fe16f2b3adb313feb9ae39e3b7a22e90489380405d2133ce33765132edbe989e6c765
+  checksum: 10c0/95931ac7aebdaca4564ed2a0cc5519b6c02aa1bbba3aed50508b804252affb2ddaf9d78744a92ee66ba738ba2794cc92e7381e63bd5e2a846120d9a72c32e72e
   languageName: node
   linkType: hard
 
@@ -892,16 +892,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@nestjs-redis/client@npm:^0.12.1":
-  version: 0.12.1
-  resolution: "@nestjs-redis/client@npm:0.12.1"
+"@nestjs-redis/client@npm:^2.1.0":
+  version: 2.1.0
+  resolution: "@nestjs-redis/client@npm:2.1.0"
   dependencies:
-    tslib: "npm:^2.8.0"
+    tslib: "npm:^2.9.1"
   peerDependencies:
-    "@nestjs/common": ^9.0.0 || ^10.0.0 || ^11.0.0
-    "@nestjs/core": ^9.0.0 || ^10.0.0 || ^11.0.0
-    redis: ^5.0.0
-  checksum: 10c0/9a25b601b1b91e3043663140462b9de2db5e6c8f7f5f8b91c6f06b1a660be059a255e558c2fefb30c2ef724dc4039e078ca0c568defbcb0793fb89c5273eb75a
+    "@nestjs/common": ^9.0.0 || ^10.0.0 || ^11.0.0 || ^12.0.0
+    "@nestjs/core": ^9.0.0 || ^10.0.0 || ^11.0.0 || ^12.0.0
+    redis: ^5.0.0 || ^6.0.0
+  checksum: 10c0/1d24c3fac451be97876c28319d7a25c0d00375747f4f43f3b669b5c9a6961251f179124353ff82095d855dc38bd25f9b712727499146aaf922ee0624f678e72a
   languageName: node
   linkType: hard
 
@@ -4892,11 +4892,11 @@ __metadata:
     "@commitlint/cli": "npm:^20.1.0"
     "@commitlint/config-angular": "npm:^20.0.0"
     "@ndb/database": "portal:./Database"
-    "@necord/lavalink": "npm:^2.0.0"
-    "@necord/localization": "npm:^5.0.0"
+    "@necord/lavalink": "npm:^2.0.1"
+    "@necord/localization": "npm:^5.0.1"
     "@necord/pagination": "npm:^3.0.0"
     "@nedcloarbr/biome-config": "npm:^2.0.2"
-    "@nestjs-redis/client": "npm:^0.12.1"
+    "@nestjs-redis/client": "npm:^2.1.0"
     "@nestjs/cli": "npm:^12.0.0"
     "@nestjs/common": "npm:^12.0.1"
     "@nestjs/config": "npm:^12.0.0"
@@ -4927,7 +4927,7 @@ __metadata:
     lavalink-client: "npm:^2.11.0"
     lint-staged: "npm:^16.2.6"
     moment: "npm:^2.30.1"
-    necord: "npm:^7.0.0"
+    necord: "npm:^7.1.2"
     parse-ms: "npm:^4.0.0"
     pg: "npm:^8.13.3"
     redis: "npm:^5.9.0"
@@ -4948,12 +4948,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"necord@npm:^7.0.0":
-  version: 7.0.0
-  resolution: "necord@npm:7.0.0"
+"necord@npm:^7.1.2":
+  version: 7.1.2
+  resolution: "necord@npm:7.1.2"
   dependencies:
     "@nuxt/opencollective": "npm:^0.4.1"
-    path-to-regexp: "npm:8.4.2"
+    path-to-regexp: "npm:9.0.1"
     tslib: "npm:^2.8.1"
   peerDependencies:
     "@nestjs/common": ^10.2.0 || ^11.0.0 || ^12.0.0
@@ -4962,7 +4962,7 @@ __metadata:
     discord.js: ^14.0.1
     reflect-metadata: ^0.2.1
     rxjs: ^7.2.0
-  checksum: 10c0/689c13b8bbeebe40fdd680e009524518000ea1b3ce3b7db50ff5a2de85839dd6b725a15e78bf0010da4a2642e5bc008a8c44b46e33497093242905c751abfe25
+  checksum: 10c0/01f2b8489159ad556a29fbc35e8a0915fbece3d7375e78bc77e7b40f444f8372cc0bf3cc2b881eddbf38953ac8ee0ba882e34edddf20f93d6a7d1d44f27a51bd
   languageName: node
   linkType: hard
 
@@ -5171,6 +5171,13 @@ __metadata:
   version: 8.4.2
   resolution: "path-to-regexp@npm:8.4.2"
   checksum: 10c0/05b115c49b47ad252ce05faa32930f643f23769c68b8bcfe78ad833545140c48bbffb3266986d6c8d5db13a64cf12e07e0d72d9882cab830efeefa553533ebaf
+  languageName: node
+  linkType: hard
+
+"path-to-regexp@npm:9.0.1":
+  version: 9.0.1
+  resolution: "path-to-regexp@npm:9.0.1"
+  checksum: 10c0/3df8372412efa8a000031b2bb31abb05c49b5c4116ccd5bc99fb7c764a67693c1e94a0ccb1b20eb23783351fed5a03d3e8ec7d0e898d38134138aa2446eba950
   languageName: node
   linkType: hard
 
@@ -6146,7 +6153,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"tslib@npm:2.8.1, tslib@npm:^2.0.3, tslib@npm:^2.8.0, tslib@npm:^2.8.1":
+"tslib@npm:2.8.1, tslib@npm:^2.0.3, tslib@npm:^2.8.1":
   version: 2.8.1
   resolution: "tslib@npm:2.8.1"
   checksum: 10c0/9c4759110a19c53f992d9aae23aac5ced636e99887b51b9e61def52611732872ff7668757d4e4c61f19691e36f4da981cd9485e869b4a7408d689f6bf1f14e62
@@ -6157,6 +6164,13 @@ __metadata:
   version: 2.7.0
   resolution: "tslib@npm:2.7.0"
   checksum: 10c0/469e1d5bf1af585742128827000711efa61010b699cb040ab1800bcd3ccdd37f63ec30642c9e07c4439c1db6e46345582614275daca3e0f4abae29b0083f04a6
+  languageName: node
+  linkType: hard
+
+"tslib@npm:^2.9.1":
+  version: 2.9.1
+  resolution: "tslib@npm:2.9.1"
+  checksum: 10c0/8ff46e7a4d19fa62c23483c89cf5ccc3906e742ef6e6d60bd3826b686143b300b4f6f04161cc1cf31a6b11fe70e1058ae4d4e4a108b5c68326d469684736a83c
   languageName: node
   linkType: hard
 
