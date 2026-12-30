@@ -55,7 +55,7 @@ const instrumentations = [getNodeAutoInstrumentations()];
 
 export const otelSDK = new NodeSDK({
 	resource,
-	metricReader,
+	metricReaders: [metricReader],
 	traceExporter,
 	instrumentations,
 	resourceDetectors: getResourceDetectors(),
