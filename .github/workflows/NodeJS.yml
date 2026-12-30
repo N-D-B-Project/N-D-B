@@ -32,3 +32,12 @@ jobs:
         
       - name: Install dependencies
         run: yarn install --immutable
+
+      - name: Build database package
+        working-directory: Database
+        run: |
+          yarn install --immutable
+          yarn build
+
+      - name: Build
+        run: yarn build
